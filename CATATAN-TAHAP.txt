@@ -1,0 +1,34 @@
+MHRN PENDIDIKAN PANCASILA — TAHAP 2
+Identitas pengembang: MHRN_KI
+Basis: repositori PJOK Guru SD (PWA offline + Capacitor + GitHub Actions).
+Sumber: MASTER PENDIDIKAN PANCASILA SMP FASE D VII–IX LENGKAP.docx.
+
+PENAMBAHAN TAHAP 2
+- Integrasi konten modul dari 26 unit kelas VII–IX.
+- Integrasi 52 tabel skenario pembelajaran (2 pertemuan per modul).
+- Halaman detail materi untuk meninjau tujuan, tabel rancangan modul, diferensiasi, remedial/pengayaan, refleksi, dan catatan guru.
+- Generator modul menyertakan tabel dan uraian sumber modul serta skenario asli.
+- Generator asesmen menyertakan tabel kisi-kisi dan instrumen yang tersedia pada master.
+- Cache PWA dinaikkan ke versi v2 agar pembaruan konten diterapkan.
+- Pemeriksaan sintaks JavaScript dengan Node.js berhasil.
+
+BELUM FINAL
+- Prota/Promes masih berupa distribusi rancangan, bukan kalender sekolah yang telah divalidasi.
+- Bank asesmen perlu diperluas menjadi butir soal per TP; jangan menganggap tabel kisi-kisi sebagai bank soal lengkap.
+- Ekspor PDF menggunakan dialog cetak perangkat; ekspor Word/Excel belum diimplementasikan khusus pada tahap ini.
+- APK perlu dibangun melalui GitHub Actions dan diuji pada perangkat Android nyata.
+- Identitas, regulasi, sumber hukum, dan alokasi JP harus ditelaah guru/sekolah sebelum digunakan resmi.
+
+
+TAHAP 3 — BANK SOAL TERINTEGRASI (5 Desember 2026)
+- Menambahkan www/bank-soal.js sebagai generator 10 butir per TP (5 PG, 3 uraian, 2 studi kasus).
+- Menambahkan menu Bank Soal per TP, filter kelas/TP/jenis, opsi tampilkan kunci, simpan draf, dan cetak.
+- Mengintegrasikan 10 butir ke keluaran Generator Asesmen & Rubrik.
+- Memperbarui cache PWA menjadi v3 agar bank soal tersedia offline.
+- Butir merupakan draf awal yang wajib ditelaah guru sebelum digunakan.
+- Pemeriksaan sintaks JavaScript dan integritas ZIP dilakukan setelah perubahan.
+
+
+TAHAP 4 (v1.1.0):
+Menambahkan identitas dan kop, kelas/siswa, presensi, daftar nilai, administrasi wali kelas, ekstrakurikuler, pusat dokumen dengan edit/preview/zoom/cetak A4, dan integrasi data administrasi ke backup JSON.
+Status: pemeriksaan sintaks dan struktur paket dilakukan; uji browser lokal terblokir kebijakan lingkungan; APK belum dibangun/diuji.
